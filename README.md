@@ -35,3 +35,7 @@ It was developed to collect and manage prospective student feedback following ca
 | Orchestration    | Kubernetes (via Rancher)                    |
 | API Testing      | Swagger UI, Postman                         |
 
+
+## Database configuration
+
+Set `DATABASE_URL` to a SQLAlchemy MySQL connection URL before starting the API. Supply it through the runtime environment or deployment secret store. Provision your own database and cluster credentials for deployment.
